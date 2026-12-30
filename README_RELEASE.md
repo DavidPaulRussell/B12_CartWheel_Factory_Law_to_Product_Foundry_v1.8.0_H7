@@ -23,7 +23,7 @@ Licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [`LICENSE`
 4. **Manifest & Vendor Hardening (`runner.py`):** Strict rejection of trailing whitespace in checksum lines, unlisted/symlinked files anywhere under `vendor/`, non-integer manifest counts, and case-insensitive duplicate paths; new `verify_integration_manifest()` wired into `python -m neural_research_kits verify`.
 5. **Audit Integrity (`audit.py`):** Generated audit artifacts are excluded from the self-scan (no self-referential digests) and verified for schema/freshness; import-alias-aware Python security scanning; comment- and string-aware JavaScript security scanning; consolidated Node-unavailable warning; version checks now require the release line across `CHANGELOG.md`, `README_RELEASE.md`, `NOTICE`, `COPYRIGHT`, and package docs.
 6. **Evidence Type Guards (`runner.py`, `bindings.py`):** Empty/non-object sidecar evidence and non-dict kit entries are rejected explicitly instead of being skipped or raising attribute errors.
-7. **CI & Tests:** `.gitattributes` (`* -text`) plus CI `core.autocrlf=false` protect byte-exact checksums on Windows; Python 3.13 added to the matrix; Node 22 LTS and PyYAML installed; expanded test suite (27 tests).
+7. **CI & Tests:** `.gitattributes` (`* -text`) plus CI `core.autocrlf=false` protect byte-exact checksums on Windows; Python 3.13 added to the matrix; Node 22 LTS and PyYAML installed; third-party actions pinned to full commit SHAs; expanded test suite (27 tests).
 
 ### Prior release (`v1.7.0` / `H6`)
 

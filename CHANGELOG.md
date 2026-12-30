@@ -38,8 +38,9 @@
   is unavailable, attributes per-file detail correctly, and tolerates missing
   Node/PyYAML explicitly.
 - CI workflow disables Git line-ending conversion, sets `persist-credentials:
-  false` on checkout, adds Python 3.13 to the matrix, runs Node 22 LTS, and
-  installs PyYAML for deep workflow YAML validation.
+  false` on checkout, pins all third-party actions to full commit SHAs, adds
+  Python 3.13 to the matrix, runs Node 22 LTS, and installs PyYAML for deep
+  workflow YAML validation.
 
 ### Changed
 

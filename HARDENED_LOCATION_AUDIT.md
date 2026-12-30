@@ -4,7 +4,7 @@
 - Audit schema: **`neural-kit-audit/v8`**
 - Audit result: **PASS**
 - Blocking issues: **0**; warnings: **23**
-- Files audited: **178** (1,603,095 bytes; 178 file records; **76,725** text lines)
+- Files audited: **178** (1,603,327 bytes; 178 file records; **76,726** text lines)
 - Generated audit artifacts excluded from self-scan: HARDENED_LOCATION_AUDIT.md, hardened_location_audit.json
 - Manifest file accounting: **178/178** files covered by checksum manifests or declared manifest roots; unaccounted **0**
 - Per-file SHA-256 digests recorded: **178** (hash algorithm: `sha256`)
@@ -45,10 +45,10 @@
 | `json` | 58 | 959,570 | 65,418 | 0 | 80 | 0 | 404 | 0 | 0 |
 | `jsonl` | 2 | 18,982 | 51 | 0 | 0 | 0 | 548 | 0 | 0 |
 | `log` | 5 | 4,611 | 33 | 0 | 0 | 0 | 310 | 0 | 2 |
-| `md` | 64 | 243,845 | 3,053 | 0 | 199 | 0 | 674 | 0 | 0 |
+| `md` | 64 | 243,945 | 3,054 | 0 | 199 | 0 | 674 | 0 | 0 |
 | `py` | 13 | 167,235 | 3,882 | 0 | 0 | 0 | 318 | 0 | 0 |
 | `txt` | 7 | 63,155 | 972 | 0 | 0 | 0 | 143 | 0 | 0 |
-| `yml` | 1 | 2,609 | 75 | 0 | 0 | 0 | 164 | 0 | 0 |
+| `yml` | 1 | 2,741 | 75 | 0 | 0 | 0 | 164 | 0 | 0 |
 
 ## Line-by-line file audit
 
@@ -60,18 +60,18 @@ artifacts themselves are excluded to avoid self-referential digests.
 | File | Kind | Bytes | Lines | Endings | Enc | Tabs | Trail ws | Max len | Status | Covered by | SHA-256 | Flags |
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|---|---|
 | `.gitattributes` | gitattributes | 102 | 2 | lf | utf-8 | 0 | 0 | 93 | ok | integration | ed372ba07377972c6f83f2a3d8ac0efe17a468da2eff2b6392dbb72f113b8b12 |  |
-| `.github/workflows/ci.yml` | yml | 2,609 | 75 | lf | utf-8 | 0 | 0 | 164 | ok | integration | 776ee5d8635726856251d974bd5fb5d5c728cd295cb080c76f93f08964401078 |  |
+| `.github/workflows/ci.yml` | yml | 2,741 | 75 | lf | utf-8 | 0 | 0 | 164 | ok | integration | 8c8c5599ff1dc34416072c32425af24486afa565266ebdb2d59791720cdfbb47 |  |
 | `.gitignore` | gitignore | 207 | 14 | lf | utf-8 | 0 | 0 | 63 | ok | integration | 03b4c04ccd4ac1a40a06b1046c677fe391df1b4d2207539d9475b474b9837b0c |  |
-| `CHANGELOG.md` | md | 11,570 | 230 | lf | utf-8 | 0 | 0 | 125 | ok | integration | fd065a0c6cd7f4c15edb96b8ec152d56f6a7a476a68e60f551fc856eb6ce8663 |  |
+| `CHANGELOG.md` | md | 11,622 | 231 | lf | utf-8 | 0 | 0 | 125 | ok | integration | caf9aa0f50122a3906c92adea0b771105d4d94e775d9aa98c1c6e97c6426945d |  |
 | `COPYRIGHT` | txt | 1,406 | 29 | lf | utf-8 | 0 | 0 | 74 | ok | integration | 714a41216da4e78bcc74212799a7e617c3afdfbee571e11a13209ae0567d665e |  |
 | `LICENSE` | txt | 35,149 | 674 | lf | utf-8 | 0 | 0 | 78 | ok | integration | 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986 |  |
 | `NEURAL_UPGRADE.md` | md | 3,033 | 44 | lf | utf-8 | 0 | 0 | 128 | ok | sidecar-root | e5daa628b3bf8a95cf3a3f90951abcafa2b08bba717de2e2bbf068f84c7ef80f |  |
 | `NOTICE` | txt | 1,242 | 26 | lf | utf-8 | 0 | 0 | 84 | ok | integration | f430b09c1b12f987adfc078be2a6ec7f890b7206f0753ba7013a2ab6cb56cc57 |  |
 | `README.md` | md | 3,062 | 40 | lf | utf-8 | 0 | 0 | 361 | ok | original | a48626ff65aaedb35ebf2e6793f16e1d53b1d41644bcd36157702829daf847e1 |  |
-| `README_RELEASE.md` | md | 4,316 | 49 | lf | utf-8 | 0 | 0 | 428 | ok | integration | 3c75b250556be4ed5a4deeb5e4e676633d2b804b2525ff053478f16373e51038 |  |
+| `README_RELEASE.md` | md | 4,364 | 49 | lf | utf-8 | 0 | 0 | 428 | ok | integration | bb02b7020ca7e1025432520bdaf513d21b9fda138997845801693c6555721f1e |  |
 | `SHA256SUMS.txt` | txt | 7,662 | 87 | lf | utf-8 | 0 | 0 | 102 | ok | manifest-root | a1753a692598a6e359929a64af0c45812209fe2373e116c08ed2261dc444ae17 |  |
 | `SHA256SUMS_NEURAL_UPGRADE.txt` | txt | 9,159 | 70 | lf | utf-8 | 0 | 0 | 143 | ok | manifest-root | bd5fab89d1fd6ce0cdd66d475c52fafb8b2b9a3d373a781461db02d251bbb75d |  |
-| `SHA256SUMS_REPO_INTEGRATION.txt` | txt | 1,621 | 18 | lf | utf-8 | 0 | 0 | 108 | ok | manifest-root | b1663e6f10cd14cb3152236b7d16060487cd2feaa03416ac5e244897d115fa55 |  |
+| `SHA256SUMS_REPO_INTEGRATION.txt` | txt | 1,621 | 18 | lf | utf-8 | 0 | 0 | 108 | ok | manifest-root | 8e5f21ea652ffa9181532ea8d1fe694b1881f60118c339c7f173078855d9d8fc |  |
 | `artifacts_digest.json` | json | 6,827 | 223 | lf | utf-8 | 0 | 0 | 88 | ok | original | 412123cfe2b677dea4bbe3f0ede0c57dc4d37a4b66e7f794af03d7c36f319e9a |  |
 | `build-receipt.json` | json | 2,667 | 98 | lf | utf-8 | 0 | 0 | 122 | ok | original | 67037c001e90587224e923e4f8b2ecdeb121e332026cff258c3a80072f696e27 |  |
 | `component-run.json` | json | 1,959 | 71 | lf | utf-8 | 0 | 0 | 133 | ok | original | 40d529fc118c81120a3d60bf6496633e3b7f29fa33d7dc9df93c3f3d97cc3c98 |  |
