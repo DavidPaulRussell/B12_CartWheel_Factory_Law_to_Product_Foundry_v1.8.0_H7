@@ -160,7 +160,7 @@ def affine_integration_row():
 
 def integration_matrix(build_root=None):
     return {
-        "build": build_profile(build_root)["folder"],
+        "build": build_profile(build_root)["build_name"],
         "package_version": PACKAGE_VERSION,
         "release_line": RELEASE_LINE,
         "hardening_revision": HARDENING_REVISION,

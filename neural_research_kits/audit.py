@@ -27,6 +27,7 @@ from pathlib import Path
 
 from .runner import (
     AUDIT_SCHEMA,
+    BUILD_NAME,
     BUILD_ROOT,
     EXPECTED_KIT_IDS,
     HARDENING_REVISION,
@@ -875,7 +876,7 @@ def audit_repository(build_root=None, check_js=True, max_listing=200, include_fi
 
     report = {
         "schema": AUDIT_SCHEMA,
-        "build": root.name,
+        "build": BUILD_NAME,
         "package_version": PACKAGE_VERSION,
         "release_line": RELEASE_LINE,
         "hardening_revision": HARDENING_REVISION,

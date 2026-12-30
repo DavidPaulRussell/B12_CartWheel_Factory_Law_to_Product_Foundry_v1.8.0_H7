@@ -325,7 +325,7 @@ def test_bindings_and_context():
     assert profile["original_manifest_untouched"] is True
 
     matrix = integration_matrix(ROOT)
-    assert matrix["build"] == ROOT.name
+    assert matrix["build"] == BUILD_NAME
     assert matrix["package_version"] == PACKAGE_VERSION
     assert len(matrix["kits"]) == 12
     assert [r["kit_id"] for r in matrix["kits"]] == EXPECTED_KIT_IDS
@@ -391,7 +391,7 @@ def test_location_audit_artifacts():
     report = json.loads(raw)
     assert report["schema"] == AUDIT_SCHEMA
     assert report["hash_algorithm"] == "sha256"
-    assert report["build"] == ROOT.name
+    assert report["build"] == BUILD_NAME
     assert report["package_version"] == PACKAGE_VERSION
     assert report["release_line"] == RELEASE_LINE
     assert report["hardening_revision"] == HARDENING_REVISION
@@ -456,7 +456,7 @@ def test_audit_file_accounting_h4():
 
 def test_node_adapter_all_kits_pass(first_apply, stored_app):
     app = first_apply
-    assert app["build"] == ROOT.name
+    assert app["build"] == BUILD_NAME
     assert app["kit_count"] == 12
     assert app["kits_passed"] == 12
     assert app["kits_failed"] == 0

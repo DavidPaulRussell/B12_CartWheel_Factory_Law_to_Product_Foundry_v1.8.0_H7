@@ -4,7 +4,7 @@
 - Audit schema: **`neural-kit-audit/v8`**
 - Audit result: **PASS**
 - Blocking issues: **0**; warnings: **23**
-- Files audited: **178** (1,603,071 bytes; 178 file records; **76,724** text lines)
+- Files audited: **178** (1,603,095 bytes; 178 file records; **76,725** text lines)
 - Generated audit artifacts excluded from self-scan: HARDENED_LOCATION_AUDIT.md, hardened_location_audit.json
 - Manifest file accounting: **178/178** files covered by checksum manifests or declared manifest roots; unaccounted **0**
 - Per-file SHA-256 digests recorded: **178** (hash algorithm: `sha256`)
@@ -46,7 +46,7 @@
 | `jsonl` | 2 | 18,982 | 51 | 0 | 0 | 0 | 548 | 0 | 0 |
 | `log` | 5 | 4,611 | 33 | 0 | 0 | 0 | 310 | 0 | 2 |
 | `md` | 64 | 243,845 | 3,053 | 0 | 199 | 0 | 674 | 0 | 0 |
-| `py` | 13 | 167,211 | 3,881 | 0 | 0 | 0 | 318 | 0 | 0 |
+| `py` | 13 | 167,235 | 3,882 | 0 | 0 | 0 | 318 | 0 | 0 |
 | `txt` | 7 | 63,155 | 972 | 0 | 0 | 0 | 143 | 0 | 0 |
 | `yml` | 1 | 2,609 | 75 | 0 | 0 | 0 | 164 | 0 | 0 |
 
@@ -71,7 +71,7 @@ artifacts themselves are excluded to avoid self-referential digests.
 | `README_RELEASE.md` | md | 4,316 | 49 | lf | utf-8 | 0 | 0 | 428 | ok | integration | 3c75b250556be4ed5a4deeb5e4e676633d2b804b2525ff053478f16373e51038 |  |
 | `SHA256SUMS.txt` | txt | 7,662 | 87 | lf | utf-8 | 0 | 0 | 102 | ok | manifest-root | a1753a692598a6e359929a64af0c45812209fe2373e116c08ed2261dc444ae17 |  |
 | `SHA256SUMS_NEURAL_UPGRADE.txt` | txt | 9,159 | 70 | lf | utf-8 | 0 | 0 | 143 | ok | manifest-root | bd5fab89d1fd6ce0cdd66d475c52fafb8b2b9a3d373a781461db02d251bbb75d |  |
-| `SHA256SUMS_REPO_INTEGRATION.txt` | txt | 1,621 | 18 | lf | utf-8 | 0 | 0 | 108 | ok | manifest-root | 92490d955049525bbeef81716ae76029969d52df66ff54f5eccaa1bd5768beaa |  |
+| `SHA256SUMS_REPO_INTEGRATION.txt` | txt | 1,621 | 18 | lf | utf-8 | 0 | 0 | 108 | ok | manifest-root | b1663e6f10cd14cb3152236b7d16060487cd2feaa03416ac5e244897d115fa55 |  |
 | `artifacts_digest.json` | json | 6,827 | 223 | lf | utf-8 | 0 | 0 | 88 | ok | original | 412123cfe2b677dea4bbe3f0ede0c57dc4d37a4b66e7f794af03d7c36f319e9a |  |
 | `build-receipt.json` | json | 2,667 | 98 | lf | utf-8 | 0 | 0 | 122 | ok | original | 67037c001e90587224e923e4f8b2ecdeb121e332026cff258c3a80072f696e27 |  |
 | `component-run.json` | json | 1,959 | 71 | lf | utf-8 | 0 | 0 | 133 | ok | original | 40d529fc118c81120a3d60bf6496633e3b7f29fa33d7dc9df93c3f3d97cc3c98 |  |
@@ -130,8 +130,8 @@ artifacts themselves are excluded to avoid self-referential digests.
 | `neural_research_kits/__init__.py` | py | 1,910 | 61 | lf | utf-8 | 0 | 0 | 102 | ok | integration | b96d3876d3e997745ff4a900e6d877c2b80c461ff9d35f2352a4fb3e2b372e7f |  |
 | `neural_research_kits/__main__.py` | py | 6,065 | 149 | lf | utf-8 | 0 | 0 | 109 | ok | integration | da3f3f1dd5a0907ce04581599b5f19cb854df453d621442e10c0bb6e9124d2ed |  |
 | `neural_research_kits/affine.py` | py | 11,611 | 325 | lf | utf-8 | 0 | 0 | 98 | ok | integration | 7cac505ff78b2769a8e24ae7b342154b26fa6f3d3967cbc17206d07c765450c5 |  |
-| `neural_research_kits/audit.py` | py | 48,687 | 1040 | lf | utf-8 | 0 | 0 | 318 | ok | integration | a3deb1ca256544032709339a522413ebef9be1cef1cc6ee68fec721bab4a1bb5 |  |
-| `neural_research_kits/bindings.py` | py | 8,600 | 202 | lf | utf-8 | 0 | 0 | 116 | ok | integration | d4b3d79f0318287042f84be46c204d4bad79611c06f28d866038fc87d6dc5bdb |  |
+| `neural_research_kits/audit.py` | py | 48,704 | 1041 | lf | utf-8 | 0 | 0 | 318 | ok | integration | bc47c35d0998cd26b44080a73c80c99d84b08f16a52a28a8f08419e3310219c0 |  |
+| `neural_research_kits/bindings.py` | py | 8,604 | 202 | lf | utf-8 | 0 | 0 | 116 | ok | integration | bf02d174c408854eec6caa36e75f9e00080dcb327801f9bc5f3e945aaf85c162 |  |
 | `neural_research_kits/runner.py` | py | 25,690 | 576 | lf | utf-8 | 0 | 0 | 107 | ok | integration | b3fa6481f95becd56dd5c9a413f8a382c279eb865d1facd800f2c0c4a24ab763 |  |
 | `next-iteration-plan.md` | md | 1,460 | 15 | lf | utf-8 | 0 | 0 | 240 | ok | original | 3fdda949914338f429140e92b1d2eda6d6c65be09be1aafb7d0702ba1fac8d41 |  |
 | `preflight/report.json` | json | 5,146 | 188 | lf | utf-8 | 0 | 0 | 318 | ok | original | 69ba4ab13d842964041e6843298013f53ea1a997d643e14b6c1fd795ec9192e5 |  |
@@ -149,7 +149,7 @@ artifacts themselves are excluded to avoid self-referential digests.
 | `src/write_reports_b12.py` | py | 380 | 10 | lf | utf-8 | 0 | 0 | 90 | ok | original | f057e8fbb7fcfb1b4c246946b894240c4f77e53eda208780c413a16653589c60 |  |
 | `task-evidence.md` | md | 19,380 | 120 | lf | utf-8 | 0 | 0 | 362 | ok | original | 2bdc1bf3b09f77b666b6d9e98bcac5e07fe8962ad2ccdf0c7dc39e65353fe678 |  |
 | `tests/test_b12.py` | py | 5,232 | 130 | lf | utf-8 | 0 | 0 | 149 | ok | original | 9aa24429898fbd92ac365d7044ae638cab22e101e58833e16c0ffeaf7a27ce25 |  |
-| `tests/test_neural_kits.py` | py | 28,934 | 718 | lf | utf-8 | 0 | 0 | 115 | ok | integration | 77cac27ba69b3651ea2abdc094b05460d821c0da4457cc963f1423ac8246dbf8 |  |
+| `tests/test_neural_kits.py` | py | 28,937 | 718 | lf | utf-8 | 0 | 0 | 115 | ok | integration | 6ae722f5c1856f4d1ddeae0f90c26fe5ad1f5e327e3350f9549e07ce3911ee04 |  |
 | `threat-model.md` | md | 1,960 | 14 | lf | utf-8 | 0 | 0 | 264 | ok | original | e648d508be9cb97fa1f94a51c57ceb351314e46ababef74e3891f8d5a5fc05fe |  |
 | `upgrades/neural_research_kits/ABILITY_REPORT.md` | md | 6,288 | 60 | lf | utf-8 | 0 | 0 | 322 | ok | sidecar-root, sidecar-inner | 2adba4aea014b4c79d7c93e64eba61c35caede9e84e659dbe3e3db67e7b4a9df |  |
 | `upgrades/neural_research_kits/PERFORMANCE_REPORT.md` | md | 1,224 | 21 | lf | utf-8 | 0 | 0 | 97 | ok | sidecar-root, sidecar-inner | dbbc1bde1d211f3de6a8434d60e1444c95b4b96df1225f19c268c305bec1d296 |  |
