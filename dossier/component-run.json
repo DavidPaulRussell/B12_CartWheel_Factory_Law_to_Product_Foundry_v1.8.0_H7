@@ -1,0 +1,71 @@
+{
+  "artifact_count": 42,
+  "build": "B12",
+  "digest": "cb4e72b7b2048ff259afa2915428b4e4536b09e8a0870e98196c0b80b41facf4",
+  "metrics": {
+    "adversarial_inputs_rejected": 20,
+    "classification_parity_14_threads": true,
+    "direct_write_attempts_rejected": 1,
+    "forged_cartridges": 12,
+    "max_cartridge_bytes": 117,
+    "promoted_cartridges": 12,
+    "rcp1_chain_ok": true,
+    "rcp1_chain_records": 24,
+    "t14_leaks_to_forge": 0
+  },
+  "mode": "python-reference",
+  "notes": "CartWheel law-to-product factory boundary, threaded parity, cartridge forging, promotion chain and adversarial rejects.",
+  "phases": [
+    {
+      "pass": true,
+      "phase": 0,
+      "short_title": "`URF v2.0.20` Bulk Harvester & Staging Vault Isolation",
+      "status": "PASS"
+    },
+    {
+      "pass": true,
+      "phase": 1,
+      "short_title": "`MACF` Swarm Audit & 8S Four-Rail Qualification",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 2,
+      "short_title": "Automated `PNRG1` Cartridge Forge & `OVPP_{\\alpha^*}` Parity Lock",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 3,
+      "short_title": "CartWheel UI Foundry Dashboard & `K_human` Promotion Gate",
+      "status": "PASS"
+    },
+    {
+      "pass": true,
+      "phase": 4,
+      "short_title": "Poisoned-Corpus Red-Team Stress Test",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 5,
+      "short_title": "Continuous Vault Indexing & Longitudinal Regression",
+      "status": "OPEN"
+    }
+  ],
+  "preflight": "PASS",
+  "probe": "b12_core",
+  "probe_ok": true,
+  "production_hold": true,
+  "replay": "PASS",
+  "target_misses": [
+    "native runner_c11 mount latency < 5 us NOT measured (no C11 compiler)",
+    "classification is a synthetic 3-class toy pipeline; no full 8S/14-class source code analysis"
+  ],
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

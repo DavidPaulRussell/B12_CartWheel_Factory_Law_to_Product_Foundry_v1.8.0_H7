@@ -1,0 +1,26 @@
+NOTICE
+======
+
+B12_CartWheel_Factory_Law_to_Product_Foundry (MPW-UMF-8S-012)
+Version: 1.8.0 (v1.8.0-neural-kits-hardened / H7)
+Copyright (C) 2026 RUSSELL PHILIP SMITHSON
+
+This software is licensed under the GNU General Public License, Version 3.0
+(GPL-3.0). See the accompanying LICENSE file for the complete license text and
+the COPYRIGHT file for ownership and scope terms.
+
+Provenance & Third-Party Notices:
+1. Original Locked Build Evidence:
+   The original B12 Python reference implementation (`B12-refimpl-python-1.0.0`),
+   original `README.md`, and `SHA256SUMS.txt` (87 entries, timing-stripped
+   replay digest `cb4e72b7b2048ff259afa2915428b4e4536b09e8a0870e98196c0b80b41facf4`)
+   are preserved byte-for-byte without modification. Gate labels and
+   PRODUCTION HOLD status remain unchanged.
+
+2. Vendored Neural Research Kits Sidecar:
+   The canonical sidecar payload under `upgrades/neural_research_kits/`
+   (12/12 kits PASS; stable application digest
+   `afcd874f034ba4ad49845f621d26ca2fab6d6e1928894071d93a9ddc31287acb`) is
+   preserved unmodified and verified via `SHA256SUMS_NEURAL_UPGRADE.txt` and
+   `upgrades/neural_research_kits/vendor_manifest.json`. See
+   `neural_research_kits/PROVENANCE.md` for source kit references.

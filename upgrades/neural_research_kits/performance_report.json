@@ -1,0 +1,42 @@
+{
+  "schema": "neural-upgrade-performance/v1",
+  "build": "B12_CartWheel_Factory_Law_to_Product_Foundry",
+  "workload_source": "build_fixture_affine_records",
+  "vectors": 20,
+  "fixture_parity_vectors": 20,
+  "evaluations_per_trial": 30000,
+  "trials": 3,
+  "affine_law_terms": 6,
+  "baseline_kind": "generic Python per-call term loop (core.py AffineLaw.evaluate equivalent)",
+  "upgraded_kind": "straight-line specialized Python evaluator with memo cache",
+  "bit_exact_parity": true,
+  "compiled_source_lines": 8,
+  "memo_cache_max_entries_used": 20,
+  "baseline_seconds_median": 0.037691,
+  "compiled_seconds_median": 0.024154,
+  "cached_seconds_median": 0.005557,
+  "baseline_qps": 795948.1,
+  "compiled_qps": 1242009.7,
+  "cached_qps": 5398499.2,
+  "speedup_compiled_vs_baseline": 1.56,
+  "speedup_cached_vs_baseline": 6.782,
+  "baseline_runs_seconds": [
+    0.031212,
+    0.037691,
+    0.045066
+  ],
+  "compiled_runs_seconds": [
+    0.024152,
+    0.024154,
+    0.025061
+  ],
+  "cached_runs_seconds": [
+    0.005537,
+    0.005557,
+    0.005573
+  ],
+  "python_version": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "kit_application_node_wall_ms": 931.68,
+  "node_version": "v26.13.1"
+}

@@ -1,0 +1,85 @@
+{
+  "build": "B12",
+  "digest": "cb4e72b7b2048ff259afa2915428b4e4536b09e8a0870e98196c0b80b41facf4",
+  "phase_statuses": [
+    {
+      "bound_cards": 156,
+      "criterion": "100% of test runs fail closed ($\\mathcal{E}_{\\mathrm{auth}}$) if an ingestion worker attempts direct writes to `PRODUCTION_SIGNED`.",
+      "pass": true,
+      "phase": 0,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 139,
+      "criterion": "100% deterministic classification parity (`QG1`) across 14 parallel worker threads; zero `T14` leaks into the forge queue.",
+      "pass": true,
+      "phase": 1,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 263,
+      "criterion": "100% of forged cartridges $\\le 4{,}096$ B, passing `QG1–QG4`, and mounting in $< 5\\,\\mu\\text{s}$ inside `runner_c11`.",
+      "pass": false,
+      "phase": 2,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 122,
+      "criterion": "Operator promotes 10+ cartridges from `STAGING_VERIFIED` to `PRODUCTION_SIGNED` with full `RCP1` chain traceability.",
+      "pass": true,
+      "phase": 3,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 288,
+      "criterion": "20/20 adversarial inputs rejected or quarantined cleanly with typed $\\Theta$ diagnostics.",
+      "pass": true,
+      "phase": 4,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 123,
+      "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+      "pass": false,
+      "phase": 5,
+      "status": "OPEN"
+    }
+  ],
+  "source_bundle": {
+    "_framework/core.py": "354a6dedf5c87d52afc85228676600498b362ae2625bcfca3cb560577795431d",
+    "_framework/engine.py": "8a46b571206c514cc1b1bb881dbdb9d7d6af73ca4d56ece45d04bf5812efcf9f",
+    "_framework/probes_b03_15.py": "a63c47fc1e9dbb2b320e3811a682005f6a737163c13922977c4595ccf41d658f",
+    "_framework/probes_b16_29.py": "03db29855330d097dbb4e6bcbc32b25b6731440697eebe3315804b4b49abfcf4",
+    "_framework/probes_b30_41_mega.py": "cc20e4b02615444ba3976f88e1fcb3bd1b57e61b5a14d6c4711c8b5da2757d2c",
+    "_framework/profiles.py": "2ac78244420ef83ed675c6ea921b1b8df52e09e065845d9b69aa0a8d6ee79434",
+    "config.json": "34df6c8b423184b48b0e41d6ef3d793466129bfd3ef34a6080c904f049bd70f8",
+    "contract/boundary.schema.json": "eedca443d2c67eb33dfa06b7af32d8fd4c57d66a3f112600fc3f5167968e24bb",
+    "contract/errors.json": "f42c04b1687b66883f3e8c642e80aeb19eef89bc239d921651ce01dd21dafb55",
+    "fixtures/expected.jsonl": "b5124f56db274de8c47f27b9b5457a78b77e4768f4a7a7210780225855f1651d",
+    "src/preflight_b12.py": "356c46d50dc537a8bde3a22251a5a55c73e96d2d4a98c72d799b61ca2fe200dd",
+    "src/replay_b12.py": "d4e94a23baab6c9fd9eb4a28e8f03b5687c9e4015facdacb6070d6d3359e409a",
+    "src/run_b12.py": "653d22f9a4bc56c1c4e94585fd3e6864c295f50a78882da5104653f6f6f5dc82",
+    "src/write_reports_b12.py": "f057e8fbb7fcfb1b4c246946b894240c4f77e53eda208780c413a16653589c60",
+    "tests/test_b12.py": "9aa24429898fbd92ac365d7044ae638cab22e101e58833e16c0ffeaf7a27ce25"
+  },
+  "spec_sha256": "696ed65c3e14f6bc446c364a2851901fcccfa800883626114de6b4d3755fe6fe",
+  "stripped_probe": {
+    "metrics": {
+      "adversarial_inputs_rejected": 20,
+      "classification_parity_14_threads": true,
+      "direct_write_attempts_rejected": 1,
+      "forged_cartridges": 12,
+      "max_cartridge_bytes": 117,
+      "promoted_cartridges": 12,
+      "rcp1_chain_ok": true,
+      "rcp1_chain_records": 24,
+      "t14_leaks_to_forge": 0
+    },
+    "notes": "CartWheel law-to-product factory boundary, threaded parity, cartridge forging, promotion chain and adversarial rejects.",
+    "ok": true,
+    "target_misses": [
+      "native runner_c11 mount latency < 5 us NOT measured (no C11 compiler)",
+      "classification is a synthetic 3-class toy pipeline; no full 8S/14-class source code analysis"
+    ]
+  }
+}

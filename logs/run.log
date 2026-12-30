@@ -1,0 +1,5 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B12] probe ok=True phases=6 digest=cb4e72b7b2048ff259afa2915428b4e4536b09e8a0870e98196c0b80b41facf4
+[B12] metrics={"adversarial_inputs_rejected": 20, "classification_parity_14_threads": true, "direct_write_attempts_rejected": 1, "forged_cartridges": 12, "max_cartridge_bytes": 117, "promoted_cartridges": 12, "rcp1_chain_ok": true, "rcp1_chain_records": 24, "t14_leaks_to_forge": 0}
+[B12] target_miss_1=native runner_c11 mount latency < 5 us NOT measured (no C11 compiler)
+[B12] target_miss_2=classification is a synthetic 3-class toy pipeline; no full 8S/14-class source code analysis

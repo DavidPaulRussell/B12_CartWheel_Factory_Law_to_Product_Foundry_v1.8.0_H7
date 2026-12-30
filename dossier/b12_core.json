@@ -1,0 +1,21 @@
+{
+  "build": "B12",
+  "metrics": {
+    "adversarial_inputs_rejected": 20,
+    "classification_parity_14_threads": true,
+    "direct_write_attempts_rejected": 1,
+    "forged_cartridges": 12,
+    "max_cartridge_bytes": 117,
+    "promoted_cartridges": 12,
+    "rcp1_chain_ok": true,
+    "rcp1_chain_records": 24,
+    "t14_leaks_to_forge": 0
+  },
+  "notes": "CartWheel law-to-product factory boundary, threaded parity, cartridge forging, promotion chain and adversarial rejects.",
+  "ok": true,
+  "probe": "b12_core",
+  "target_misses": [
+    "native runner_c11 mount latency < 5 us NOT measured (no C11 compiler)",
+    "classification is a synthetic 3-class toy pipeline; no full 8S/14-class source code analysis"
+  ]
+}

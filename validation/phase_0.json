@@ -1,0 +1,61 @@
+{
+  "bound_cards": {
+    "anchors": 11,
+    "finished_future": 48,
+    "prompt_vault": 108,
+    "total": 156
+  },
+  "canonical_stages": [
+    "S1_SCOPE",
+    "S2_SOURCE",
+    "S3_BOUNDARY",
+    "S4_PREP"
+  ],
+  "criterion": "100% of test runs fail closed ($\\mathcal{E}_{\\mathrm{auth}}$) if an ingestion worker attempts direct writes to `PRODUCTION_SIGNED`.",
+  "evidence_files": [
+    "qualification/b12_core.json",
+    "validation/phase_0_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 0",
+  "gate0_criterion": "100% of test runs fail closed ($\\mathcal{E}_{\\mathrm{auth}}$) if an ingestion worker attempts direct writes to `PRODUCTION_SIGNED`.",
+  "original_gate_present": true,
+  "pass": true,
+  "phase": 0,
+  "phase0_criterion": "100% of test runs fail closed ($\\mathcal{E}_{\\mathrm{auth}}$) if an ingestion worker attempts direct writes to `PRODUCTION_SIGNED`.",
+  "phase0_pass": true,
+  "phase0_reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b12_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "phase0_status": "PASS",
+  "phase_label": "Phase 0: `URF v2.0.20` Bulk Harvester & Staging Vault Isolation",
+  "probe": {
+    "metrics": {
+      "adversarial_inputs_rejected": 20,
+      "classification_parity_14_threads": true,
+      "direct_write_attempts_rejected": 1,
+      "forged_cartridges": 12,
+      "max_cartridge_bytes": 117,
+      "promoted_cartridges": 12,
+      "rcp1_chain_ok": true,
+      "rcp1_chain_records": 24,
+      "t14_leaks_to_forge": 0
+    },
+    "name": "b12_core",
+    "notes": "CartWheel law-to-product factory boundary, threaded parity, cartridge forging, promotion chain and adversarial rejects.",
+    "ok": true,
+    "target_misses": [
+      "native runner_c11 mount latency < 5 us NOT measured (no C11 compiler)",
+      "classification is a synthetic 3-class toy pipeline; no full 8S/14-class source code analysis"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b12_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "rg_gates": [
+    "RG0",
+    "RG1",
+    "RG2",
+    "RG3"
+  ],
+  "short_title": "`URF v2.0.20` Bulk Harvester & Staging Vault Isolation",
+  "status": "PASS"
+}
